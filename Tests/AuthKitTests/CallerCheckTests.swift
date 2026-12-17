@@ -65,6 +65,7 @@ import Testing
     #expect(CallerCheck.pinnedIdentifiers.contains("cc-sudo"))
     #expect(CallerCheck.pinnedIdentifiers.contains("synckitd"))
     #expect(CallerCheck.pinnedIdentifiers.contains("cci"))
+    #expect(CallerCheck.pinnedIdentifiers.contains("cci-core"))
     // The shipped cookiesync CLI carries goreleaser's module-path identifier.
     #expect(CallerCheck.pinnedIdentifiers.contains("com.github.yasyf.cookiesync"))
 }
